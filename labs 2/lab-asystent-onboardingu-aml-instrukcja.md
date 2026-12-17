@@ -4,7 +4,7 @@ Szkolenie AI · Q Securities · grudzień 2026 · narzędzie: Agent Builder w Mi
 
 > **Cel labu.** Zbudujesz agenta, który pomaga przyjmować klientów według procedury AML/KYC. Potem sprawdzisz, jak zmieniają się jego odpowiedzi, gdy włączasz i wyłączasz wyszukiwanie w internecie oraz zmieniasz jedno zdanie w instrukcji. Zobaczysz, skąd biorą się odpowiedzi „pewne, ale nieprawdziwe”.
 
-> **Materiał.** Procedura przyjęcia klienta pod linkiem `[LINK DO PROCEDURY]`. To fikcyjna procedura przygotowana na szkolenie.
+> **Materiał.** Procedura przyjęcia klienta pod linkiem `https://github.com/kali11/szkolenie-15-12-2026/blob/main/labs%202/procedura-przyjecia-klienta-aml-kyc.md`. To fikcyjna procedura przygotowana na szkolenie.
 
 Nazwy przycisków podajemy po angielsku. W polskiej wersji Copilota mogą brzmieć trochę inaczej.
 
