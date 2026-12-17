@@ -10,9 +10,9 @@ Szkolenie AI · Q Securities · grudzień 2026 · narzędzie: claude.ai (plan da
 > - „Rekomendacje dla podmiotów rynku finansowego dot. wpływu modeli Frontier AI na cyberbezpieczeństwo” (UKNF, 4 strony): https://www.knf.gov.pl/knf/pl/komponenty/img/Rekomendacje_dla_podmiotow_rynku_finansowego_dot_wplywu_modeli_Frontier_AI_na_cyberbezpieczenstwo_99167.pdf
 > - „Wpływ rozwoju modeli AI na dynamikę zagrożeń – obserwacje i dobre praktyki” (CSIRT KNF, 23.07.2026, 9 stron): https://www.knf.gov.pl/knf/pl/komponenty/img/Wplyw_rozwoju_modeli_AI_na_dynamike_zagrozen_99198.pdf
 >
-> Skille od prowadzącego: `knf-notatka.zip` i `plan-wdrozenia.zip`. Nie rozpakowuj ich.
-
-Nazwy przycisków podajemy po angielsku, tak jak w claude.ai. Układ menu może się trochę różnić, bo Claude często go zmienia.
+> Skille od prowadzącego: `knf-notatka.zip` i `plan-wdrozenia.zip`. Pobierzesz je stąd:
+- https://github.com/kali11/szkolenie-15-12-2026/blob/main/labs%203/plan-wdrozenia.zip[https://github.com/kali11/szkolenie-15-12-2026/blob/main/labs%203/plan-wdrozenia.zip]
+- https://github.com/kali11/szkolenie-15-12-2026/blob/main/labs%203/knf-notatka.zip[https://github.com/kali11/szkolenie-15-12-2026/blob/main/labs%203/knf-notatka.zip]
 
 ## Krok 0. Konto i prywatność
 
@@ -79,8 +79,6 @@ Z dokumentu KNF przygotuj krótką notatkę dla domu maklerskiego. Notatka pomag
 - Nie oceniaj, czy dokument jest wiążący, chyba że dokument sam to mówi.
 - Na końcu dodaj zdanie: „Notatka przygotowana z pomocą AI. Przed wysłaniem sprawdź cytaty w dokumencie źródłowym.”
 ````
-
-Na czat szkolenia wpisz: po której części pliku Claude pozna, że ma użyć tego skilla?
 
 ## Krok 2. Wgraj skill knf-notatka
 
