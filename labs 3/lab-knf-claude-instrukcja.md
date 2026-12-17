@@ -82,12 +82,10 @@ Z dokumentu KNF przygotuj krótką notatkę dla domu maklerskiego. Notatka pomag
 
 ## Krok 2. Wgraj skill knf-notatka
 
-1. W lewym panelu wybierz **Customize**, potem **Skills**.
-2. Kliknij **+**, potem **Create skill** i **Upload a skill**.
+1. W lewym panelu wybierz **Explore**
+2. Kliknij **Add**, potem **Upload plugin**
 3. Wskaż plik `knf-notatka.zip`.
-4. Skill pojawi się na liście Twoich skilli. Sprawdź, czy przełącznik przy nim jest włączony.
-
-> **Jeśli w panelu widzisz Plugins zamiast Customize.** Wybierz **Plugins**, potem **Add** i **Upload plugin**, a następnie wskaż ten sam plik zip.
+4. Skill pojawi się na liście Twoich pluginów. 
 
 > **Jeśli wgrywanie się nie udaje.** Otwórz nową rozmowę i jako pierwszą wiadomość wklej całą treść skilla z kroku 1 z dopiskiem: „Stosuj tę instrukcję w całej rozmowie. Potwierdź jednym zdaniem”. Efekt będzie podobny, tylko Claude nie zapamięta skilla na później.
 
