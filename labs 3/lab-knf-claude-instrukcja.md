@@ -11,8 +11,8 @@ Szkolenie AI · Q Securities · grudzień 2026 · narzędzie: claude.ai (plan da
 > - „Wpływ rozwoju modeli AI na dynamikę zagrożeń – obserwacje i dobre praktyki” (CSIRT KNF, 23.07.2026, 9 stron): https://www.knf.gov.pl/knf/pl/komponenty/img/Wplyw_rozwoju_modeli_AI_na_dynamike_zagrozen_99198.pdf
 >
 > Skille od prowadzącego: `knf-notatka.zip` i `plan-wdrozenia.zip`. Pobierzesz je stąd:
-- https://github.com/kali11/szkolenie-15-12-2026/blob/main/labs%203/plan-wdrozenia.zip[https://github.com/kali11/szkolenie-15-12-2026/blob/main/labs%203/plan-wdrozenia.zip]
-- https://github.com/kali11/szkolenie-15-12-2026/blob/main/labs%203/knf-notatka.zip[https://github.com/kali11/szkolenie-15-12-2026/blob/main/labs%203/knf-notatka.zip]
+- https://github.com/kali11/szkolenie-15-12-2026/blob/main/labs%203/plan-wdrozenia.zip
+- https://github.com/kali11/szkolenie-15-12-2026/blob/main/labs%203/knf-notatka.zip
 
 ## Krok 0. Konto i prywatność
 
